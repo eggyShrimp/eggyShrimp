@@ -26,7 +26,7 @@
 
 ## 🛠️ AI 工作流工具链
 
-给 AI Agent 用的几个小工具，挂在 Obsidian vault 上。
+让 AI Agent 在 Obsidian vault 上有长期记忆。工作流就是：Agent 干活 → supervisor 盯着别跑偏 → 经验自动写进 vault → 下次干活前先翻翻以前踩过的坑。
 
 - **[pearl](https://github.com/eggyShrimp/pearl)**：语义搜索 vault，Agent 动手前先翻翻历史笔记
 - **[matcha](https://github.com/eggyShrimp/matcha)**：帮 agent 把工作记忆写进 vault，自动整理归档
